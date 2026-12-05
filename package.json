@@ -1,0 +1,1 @@
+{"description":"vibe知识大赏 · 口播工作台（带智能体），20 步从选题做到成片，三道确认门，费用算清再动手","license":"MIT","name":"vibe-agent-workbench","private":true,"scripts":{"serve":"python3 -m http.server 8000","test":"node tests/smoke.js"},"version":"1.0.0"}
